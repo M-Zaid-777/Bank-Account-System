@@ -1,6 +1,18 @@
 # Bank-Account-System
 
-C++ console banking-system university project.
+Menu-driven C++ account-management application developed as a university project. It demonstrates account records, input validation, and banking operations through a Windows console interface.
+
+## Features
+
+- Create and maintain account-holder records.
+- Handle deposits, withdrawals, and balance enquiries through menu workflows.
+- List, modify, and delete account records.
+
+## Project structure
+
+- `Bank Account.sln` — Visual Studio solution.
+- `Bank Account/MainMenu.h` — application entry point and menu workflows.
+- `Bank Account/Account.h` — account data and operations.
 
 ## Technology
 
