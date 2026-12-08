@@ -7,17 +7,25 @@ A menu-driven C++ program for managing bank account records. It was built as a u
 - Creates and maintains account-holder records.
 - Handles deposits, withdrawals, and balance enquiries.
 - Lets the user list, update, and delete records through menu options.
-- Keeps records in memory only. Account data is lost when the program closes; no file or database storage is included.
+- Stores account records in a linked list. The data is cleared when the program closes.
 
 ## Project files
 
 - `Bank Account.sln` is the Visual Studio solution.
+- `Bank Account/Bank Account.cpp` is the source file compiled by the project. It includes `MainMenu.h`, where `main()` is defined.
 - `Bank Account/MainMenu.h` contains the main menu and application flow.
 - `Bank Account/Account.h` defines account data and operations.
 
 ## Build it locally
 
-Open `Bank Account.sln` in Visual Studio with the C++ desktop tools installed. The project uses an older Visual Studio format, so you may be asked to retarget the toolset. Build and run it as a console application.
+1. Open `Bank Account.sln` in Visual Studio on Windows with the **Desktop development with C++** workload and a Windows SDK installed.
+2. Choose the `Win32` platform. The solution defines `Debug` and `Release` configurations and was created with the Visual C++ 2012 (`v110`) toolset. If `v110` is unavailable, retarget the project to an installed toolset and SDK.
+3. Build the solution and start the console application. The project uses `stdafx.h` for precompiled headers. If the compiler reports that the header is missing from `Bank Account.cpp`, include it before `MainMenu.h` or update the precompiled header settings for that source file.
+
+## Known limitations
+
+- File or database storage, including SQLite, has yet to be implemented.
+- The console prompts for identity and contact details. Use sample data when trying the university project.
 
 ## Hosting
 
