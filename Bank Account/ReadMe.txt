@@ -1,40 +1,18 @@
-========================================================================
-    CONSOLE APPLICATION : Bank Account Project Overview
-========================================================================
+Bank Account System project files
+=================================
 
-AppWizard has created this Bank Account application for you.
+See ../README.md for setup, usage, and current limitations.
 
-This file contains a summary of what you will find in each of the files that
-make up your Bank Account application.
+Bank Account.vcxproj defines the Windows console application. It has Debug
+and Release configurations for Win32 and targets the Visual C++ 2012
+(v110) toolset. The .vcxproj.filters file groups files in Solution Explorer.
 
+Bank Account.cpp includes MainMenu.h, which contains main() and the console
+menu. Account.h implements account records and balance operations. Time.h,
+logo.h, and Bar.h provide the console display helpers.
 
-Bank Account.vcxproj
-    This is the main project file for VC++ projects generated using an Application Wizard.
-    It contains information about the version of Visual C++ that generated the file, and
-    information about the platforms, configurations, and project features selected with the
-    Application Wizard.
+stdafx.cpp builds the precompiled header for stdafx.h. targetver.h includes
+the Windows SDK version header.
 
-Bank Account.vcxproj.filters
-    This is the filters file for VC++ projects generated using an Application Wizard. 
-    It contains information about the association between the files in your project 
-    and the filters. This association is used in the IDE to show grouping of files with
-    similar extensions under a specific node (for e.g. ".cpp" files are associated with the
-    "Source Files" filter).
-
-Bank Account.cpp
-    This is the main application source file.
-
-/////////////////////////////////////////////////////////////////////////////
-Other standard files:
-
-StdAfx.h, StdAfx.cpp
-    These files are used to build a precompiled header (PCH) file
-    named Bank Account.pch and a precompiled types file named StdAfx.obj.
-
-/////////////////////////////////////////////////////////////////////////////
-Other notes:
-
-AppWizard uses "TODO:" comments to indicate parts of the source code you
-should add to or customize.
-
-/////////////////////////////////////////////////////////////////////////////
+Records are stored in memory for the current session. Persistent storage
+has yet to be implemented.
