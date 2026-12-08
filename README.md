@@ -7,6 +7,7 @@ A menu-driven C++ program for managing bank account records. It was built as a u
 - Creates and maintains account-holder records.
 - Handles deposits, withdrawals, and balance enquiries.
 - Lets the user list, update, and delete records through menu options.
+- Keeps records in memory only. Account data is lost when the program closes; no file or database storage is included.
 
 ## Project files
 
